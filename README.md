@@ -1,18 +1,19 @@
-## Preface
-If you are looking for a serious project then this is not for you. It is based on a flawed design with easy improvements. Go buy something that is proven to sound good. This is not it. That said you will have something perfectly listenable and a cheap entry point to vacuum tube amplification.
+# 12AU7-Headphone-Amplifier
 
-## 12AU7-Headphone-Amplifier
+## Introduction
 
 Headphone amplifier with 12AU7 preamp section. Based from the Bravo Audio V2 amplifier.
 
-I've been using a Bravo Audio V2 headphone amplifier on and off for probably ten years now. The build quality is bad and it's a miracle that it has lasted just this long. It's had multiple repairs, modifications and heavy use for the whole time. I went to find a new one and they have since disappeared from the internet. Well, perfect excuse to build a replica where cost is not an issue.
+I've been using a Bravo Audio V2 headphone amplifier on and off for probably ten years now. The build quality is bad and it's a miracle that it has lasted just this long. It's had multiple repairs, modifications and heavy use for the whole time. I went to find a new one and they have since disappeared from the internet. SO I had to build my own and try improve it a little while at it.
 
 I've designed it to use the power supply from my existing unit. The modifications made to this are: better quality output MOSFETs, better quality current regulators, a better choice of input capacitor value, better choice of input capacitor type, removal of useless bridge between valve heaters, larger regulator heatsink, adjustable anode bias and removal of the awful blue LED.
 
-## Builds
+>[!NOTE]
+>This is probably the cheapest way to get into vacuum tube amplification.
 
+## Build Photos
 
-## Me
+### Me
 
 ![Bravo Amp Rep V1 2](https://github.com/sillyhatday/12AU7-Headphone-Amplifier/assets/65309612/0c12abed-224b-4746-88f3-91b910cedec0)
 ![WhatsApp Image 2023-11-28 at 17 54 07_dc16360e](https://github.com/sillyhatday/12AU7-Headphone-Amplifier/assets/65309612/ac1c4b83-45c0-4f2f-81c2-c8712ad9e2e9)
@@ -24,17 +25,21 @@ I've designed it to use the power supply from my existing unit. The modification
 
 ## General Information on the original amplifier:
 
-The whole base of this project was this little amplifier that could. It seemed more of a curiosity or a gateway to higher level vacuum tube amplifiers, from around 2013 onwards. I found it fascinating. Working from memory, this small curiosity actually seemed to get some praise. There was a lot of cheap Chinese valve amplifiers on sale at this time and it seemed like a lot of them were complete trash or didn't even use the vacuum tube. This was the cheapest vacuum tube headphone amp around at the time. I don't know if there is a replacement for this by someone else these days; I feel that it's legacy should live on.
+The whole base of this project was this little amplifier that could. It seemed more of a curiosity or a gateway to higher level vacuum tube amplifiers from around 2013 onwards. I found it fascinating. This small curiosity actually seemed to get some praise. There was a lot of cheap Chinese valve amplifiers on sale at this time and it seemed like a lot of them were complete trash or didn't even use the vacuum tube. This was the cheapest vacuum tube headphone amp around. I feel that it's legacy should live on.
 
-Many of the more invested audio geeks will say it sound bad. That is unfair. It does not sound bad at all, in fact it sounds good. I think everyone has heard bad sounding audio equipment, they know how bad it sounds. The threshold of sounding good, doesn't change based on how much better higher level equipment sounds. Justification for your high level spending changes the threshold of good sound for yourself. There are better things out there of course. At the time this thing with some small modifications could compete with amplifiers and 4 times the price (based on what I've read).
+Many of the more invested audio geeks will say it sound bad. That is unfair. It does not sound bad at all, in fact it sounds good. I think everyone has heard bad sounding audio. The threshold of sounding good, doesn't change based on how much better higher level equipment sounds. Justification for high level spending changes the threshold of *good sound*. There are better things out there of course. At the time this thing with some small modifications could compete with amplifiers and 4 times the price.
 
-So why not carry on the legacy of an absolute entry level vacuum tube headphone amplifier. Even with the cost of high quality components, the cost of this isn't far beyond the price of these things originally. I think they were around £60 at the cheapest. With all parts needed and the PCB it isn't far off. The included Chinese vacuum tube wasn't great. Changing the included vacuum tube is a solid improvement.  The idea of the best sounding tube is a whole story in itself, therefore it is up to you to decide what is best. You shouldn't discount the cheap tube ones, you can find something that sounds good to you. Different genres of music match other tubes better. Over the years I settled on a Brimar 12AU7, that was brand new from someone I knew.
+So why not carry on the legacy of an absolute entry level vacuum tube headphone amplifier. Even with the cost of high quality components, this isn't far beyond the price of these things originally. I think they were around £60.
 
-5963 tubes are, or were, the cheapest option. Philips 5963 is probably the worst I have heard, it is detailed and clear sounding, a nice sound all around. The problem is it sounds like all sound is coming from one place. It doesn’t sound bad as such. They are so cheap it is worth getting one to play around with.
-The RCA 5963 sounds a little warmer than that. It has a much more open sound and the magic you want from a tube amp. Super airy open soundstage, beyond anything I’ve heard with headphones before. Details that I’ve not heard before come out naturally. Well recorded drums, the cymbols don’t just have that usual sound but you can hear the metal resonate. Magical. The downside is it does loose some low end. It’s more suited to something like Jazz where the details really make the music.
+The included Chinese vacuum tube wasn't great. Changing the included vacuum tube is a solid improvement. You shouldn't discount cheap tubes, if anything they can provide some interesting sounds. Different genres of music match other tubes better. Over the years I settled on a Brimar 12AU7, that was brand new from someone I knew.
+
+5963 tubes are, or were, the cheapest option. Philips 5963 is probably the worst I have heard, it is detailed and clear sounding, but it doesn't have any soundstage. They are so cheap it is worth getting one to play around with.
+
+The RCA 5963 sounds a little warmer than that. It has a much more open sound and the magic you want from a tube amp. Super airy open soundstage, beyond anything I’ve heard with headphones before. Details that I’ve not heard before come out naturally. The downside is it does loose some low end. It’s more suited to slower music where details really make it.
+
 The Brimar 12AU7 is where it is at. It looses detail over the other two but doesn't sound muffled. It smooths out the midrange while not pushing it back. The low end gains a butter smooth clarity and a boost over the RCA Grey plate. The whole sound is coloured by a warm tone. It sounds great with rock and metal where the brittle sounding guitars have the edge taken away and meld into thick soup without loosing the individual details.
 
-I hope that anyone who wants to experiment with vacuum tubes can find some enjoyment from this project. It doesn't have to be an expensive hobby. It should be something that is fun and within your budget. If you can't afford the best stuff out there, then don't worry, there are a lot of cheap options out there like this little amplifier that could.
+I hope that anyone who wants to experiment with vacuum tubes can find some enjoyment from this project.
 
 ![Bravo-Audio-V2-Class-A-12AU7-Tube-Multi-Hybrid-Headphone-Amplifier-Listen-to-Better-Music-2219735662](https://github.com/sillyhatday/12AU7-Headphone-Amplifier/assets/65309612/a616416b-b9f8-4374-bb6d-3059405e4e6e)
 
@@ -66,20 +71,22 @@ I hope that anyone who wants to experiment with vacuum tubes can find some enjoy
 
 ![Footprint notes](https://github.com/sillyhatday/12AU7-Headphone-Amplifier/assets/65309612/7611e690-aa84-47bd-85c4-8689cdeca6ff)
 
-### Notes:
+>[!TIP]
+>You can choose freely as to which MOSFET to use in the amplifier. The best ones are the IRL series. Avoid the IRF630 unless you like a slow filtered roll off above 10kHz. The input capacitance is brutal. You might like that sound and it is the cheapest one so feel free to experiment.
+>Valve choice is really what this is all about. There are huge differences in sound between them. Look at other models than the 12AU7 too. I have only tested the 5963 but here are some other types that should work too: 6189, 5963, 12AX7, 12AT7, 5814 and more.
 
-You can choose freely as to which MOSFET to use in the amplifier. The best ones are the IRL series. I think the IRF should still sound very good indeed. Avoid the IRF630 unless you like a slow filtered roll off above 10kHz. The input capacitance is brutal. You might like that sound and it is the cheapest one so feel free to experiment.
-Valve choice is really what this is all about. There are huge differences in sound between them. Some more than others. Then you also have other ranges of valve that are similar to the 12AU7. I have only tested the 5963 but here are some other types that should work too: 6189, 5963, 12AX7, 12AT7, 5814 and more when I find my notes.
-
-## Information on the design:
+## Design Breakdown:
 
 ### Bias control resistors:
 
 A major flaw in the original design of this amp was the poorly calculated (or not calculated) bias for the 12AU7 anode. I have not done any measurements on the original amplifier, but I took measurements on the prototype of this newly built amplifier using the same value parts as the original. The 12AU7 needs a constant current following through the anode. The small PNP transistors are setup as a constant current source for this purpose. The current flow being used is only a few hundred uA. I’ve not looked into the optimal current to use yet for a 12AU7 but as the whole thing is being run from 24v the tube is working well outside it’s optimal setting to begin with.
+
 The constant current flowing through the valve is affected by the signal input to the grid. The changing voltage on the grid tries its best to change the current flowing through the 12AU7. The constant current source fights back and adjust the voltage on the anode to keep the current constant. This changing voltage on the anode is fed into the MOSFET stage.
 
 To properly set the bias without a target number, you just need to play it by ear, literally. Just go with what setting sounds best to you, while keeping the anode current as low as possible as this will increase the idle current through the MOSFET stage, creating more heat. The heatsink size is already at its limit for the MOSFETs. If higher anode current is needed, I suggest using larger heatsinks on the MOSFETs. These cheap heatsinks should be able to stack. Put a small film of thermal paste on the top of the heatsink and force the pins on the bottom of another into the channels on the top of the first. Alternatively, there are some slightly taller versions.
+
 The actual setting of the bias, in reality, is not so easy to set by measuring current. Due to ohms law though we know current can be changed by changing resistance or voltage. With the amplifier in a steady idle state, measure the voltage on the test points TP1 to TP3 and TP2 to TP3. The voltage will vary depending on the 12AU7 being used. I find most of them to be similar. The factory values for the bias had the anode below 10v, which does work, but an extra volt on every valve I tried makes a huge difference in sound quality. I’ve found 10.5 to 10.8v on all the valves I tried to be the minimum voltage before loosing sound quality. Anything higher just seems to be wasted energy and extra heat.
+
 The range of settings available are larger enough to be more than needed without causing damage to anything if used only for a short period. I can’t guarantee that the highest current setting will not boil your 12AU7 and output MOSFETs.
 
 ### Output impedance:
@@ -107,60 +114,37 @@ I think I have accomplished what I set out to do. I had fun and created somethin
 
 ## Changelog:
 
-### Changes from version 1.1 to version 1.2 are as follows:
+V1.2
+- Added valve anode bias adjustment pots with limiting resistor and test points for easier bias setting.
+- Added 3.5mm input and output jacks for extra flexibility.
+- Changed valve socket footprint to fit the socket better.
+- Changed heatsink footprint to actually fit the heatsink. The provided diagrams were not even close to reality.
+- Changed audio input capacitors to a more suitable type. May improve sound quality, maybe not.
+- Removed a 100nF filter capacitor. The remaining one is a token gesture.
+- Changed output resistor to low value for better impedance matching.
 
-Added valve anode bias adjustment pots with limiting resistor and test points for easier bias setting.
+V1.1
+- Capacitor silk screen orientation corrected. Used wrong symbols in the schematic and it caused the footprint to be totally random.
+- Volume potentiometer wired weird. I could have caught this but I didn't. Schematic symbol not very clear honestly.
+- Volume potentiometer position moved slightly.
+- TO220 packages moved slightly closer their heatsinks.
+- Headphone output footprint backwards. Impossible to know without having the component to look at and reference to the footprint.
+- Swapped the left and right input caps to actually be on the left and right. Why I crossed them over I don't know. Makes no difference, I just like to have left on the left and rightr on the right.
+- Added L and R to input jack footprint. If not using colour coded jacks you can tell the difference. If using colour coded jacks you can see which to put where.
 
-Added 3.5mm input and output jacks for extra flexibility.
+# Future Ideas:
 
-Changed valve socket footprint to fit the socket better.
+***No longer plan to do any more with this design and just move onto something new. If someone wants to continue themselves, here are some ideas***
 
-Changed heatsink footprint to actually fit the heatsink. The provided diagrams were not even close to reality.
-
-Changed audio input capacitors to a more suitable type. May improve sound quality, maybe not.
-
-Removed a 100nF filter capacitor. The remaining one is a token gesture.
-
-Changed output resistor to low value for better impedance matching.
-
-### Changes from version 1 to version 1.1 are as follows:
-
-Capacitor silk screen orientation corrected. Used wrong symbols in the schematic and it caused the footprint to be totally random.
-
-Volume potentiometer wired weird. I could have caught this but I didn't. Schematic symbol not very clear honestly.
-
-Volume potentiometer position moved slightly.
-
-TO220 packages moved slightly closer to heatsinks.
-
-Headphone output footprint backwards. Impossible to know without having the component to look at and reference to the footprint.
-
-Swapped the left and right input caps to actually be on the left and right. Why I crossed them over I don't know. Makes no difference, I just like to have left on the left and rightr on the right.
-
-Added L and R to input jack footprint. If not using colour coded jacks you can tell the difference. If using colour coded jacks you can see which to put where.
-
-# Future revisions:
-
-*No longer plan to do any more with this design and just move onto something new*
-
-USB-C power supply. It can be done. How complex it may be, I do not know. This needs 24v and max USB-C power is 20v? I'm not sure, but it would be a very nice additon. A nice linear regulated power supply would be best, but this is a cheap fun toy.
-
-Add some power filtering such as a choke or some inductor. I need to learn more about the effects of this, what is best and how to calculate it.
-
-First major modification I would like to do is remove the valve heaters from the audio signal path. This helps with sound quality as it causes crosstalk between channels. This will require much larger heat sinks for the current regulators as they will have to deal with an extra 6.3v. Along with a separate 6.3v power supply for the heaters whether on the board regulating 24v down to 6.3v or completely separate.
-
-In general I would like to use bigger heatsinks on everything to keep things much cooler. The standard heatsinks are a burn hazard. They run very hot. This has not proven to be an issue with reliability.
-
-Do more work on laying out the board to keep each channel separated as best as possible, also keep input and output signal paths separated. Need to learn more about PCB design to improve this.
-
-Input gain switch. Probably add a selectable resistor to the input volume pot to tame the volume. You barely have to turn this thing 45 degrees from 0 and it blows out your ears. More control of the dial would be better while allowing it to be switched out to run higher impedance headphones. This will also allow you to compensate for running higher output impedance values by allowing more input signal in and lower output values you can switch in a higher resistance.
-
-Higher running voltage. This will probably be the hardest to implement. It most probably will not work with this design or require many parallel parts to distribute extra power losses. This will also make the size much much bigger than before. Probably double the voltage to 48v and quadruple the amount of MOSFETS and different current regulation.
-
-Is it possible to create a true balanced headphone output. I need to learn much more about amplifier design and the workings of balanced amplifiers to do this. It might
- not even be possible with this design.
-
-Using of different valves from the family like a 12AX7 and 12AT7. Again my not be possible to make anything good but worth a look at.
+- USB-C power supply. This needs 24v and max USB-C power is 20v? I'm not sure, but it would be a very nice additon. WHack on a cheap USB-C spoof module.
+- Add some power filtering such as a choke or some inductor. I need to learn more about the effects of this, what is best and how to calculate it.
+- Remove the valve heaters from the audio signal path. This helps with sound quality as it causes crosstalk between channels. This requires much larger heat sinks for the current regulators as they will have to deal with an extra 6.3v. Along with a separate 6.3v power supply for the heaters.
+- Bigger heatsinks on everything to keep things much cooler. The standard heatsinks are a burn hazard. They run very hot. This has not proven to be an issue with reliability.
+- Do more work on laying out the board to keep each channel separated as best as possible, also keep input and output signal paths separated.
+- Input gain switch. Probably add a selectable resistor to the input volume pot to tame the volume. You barely have to turn this thing 45 degrees from 0 and it blows out your ears.
+- Higher running voltage. This will probably be the hardest to implement. It most probably will not work with this design or require many parallel parts to distribute extra power losses. This will also make the size much much bigger than before. Probably double the voltage to 48v and quadruple the amount of MOSFETS and different current regulation. Might not even sound better.
+- Is it possible to create a true balanced headphone output. It might not even be possible with this design. IDK I'm just a smol boi.
+- Using of different valves from the family like a 12AX7 and 12AT7. Any benifit?
 
 ## License
 
