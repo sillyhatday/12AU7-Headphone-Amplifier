@@ -100,17 +100,6 @@ Experiment and find out what sounds best to you.
 The original design once more used less than ideal components. The choice of 1uf was decent enough but caused a bass roll off in the sub bass region and as the higher bass frequencies are in the space where this filtering effect happens, it causes phasing issues with those frequencies. Once more affecting the sound quality. Changing to 2.2uf moves the filter even lower and well out of the way. They are not needed at all if your source connected to the input has no DC bias on it. Any of that will affect the sound quality and/or throw the tube into a run away.
 The other issue is the type of capacitor used. The original used electrolytic type. The problem with this is the input has no DC bias on either side of it. So with AC source input you are running the capacitor into reverse bias. It’s well within the tolerance limits but it still uses the capacitor in a non optimal way. So 2.2uf film capacitors are used instead. The bass should be cleaner and possibly sound better over all using a more suitable capacitor type.
 
-## Final thoughts:
-
-I made a list at the start of this project of my thoughts about future improvements. I don’t think it is really worth adding so many large changes into this design. It sounds pretty good as it stands now.
-
-To continue changing this design is missing the point of it. It was to create a cheap vacuum tube amplifier from an existing flawed design to have fun with. No amount of tweaking forever will improve things much more (With one exception) than this. It’s worth putting the time into a fresh new design, based on knowledge gained from this project. I did my best to reverse engineer this to learn. Nothing I’ve done was without knowing how it works.
-
-To the one exception is the removal of the valve heaters from the current path of the MOSFETs. That is still worth doing. It will require a board redesign for extra components and the huge heatsinks it will require on the LM317s. I’ll make that a separate project and call it the plus version of this or something.
-After that I feel like starting something else like this completely from scratch. That will take some time.
-
-I think I have accomplished what I set out to do. I had fun and created something usable. As a bonus it also sounds better than I thought it ever would. Happy listening.
-
 ## Changelog:
 
 V1.2
