@@ -15,13 +15,13 @@ I've designed it to use the power supply from my existing unit. The modification
 
 ### Me
 
-![Bravo Amp Rep V1 2](https://github.com/sillyhatday/12AU7-Headphone-Amplifier/assets/65309612/0c12abed-224b-4746-88f3-91b910cedec0)
-![WhatsApp Image 2023-11-28 at 17 54 07_dc16360e](https://github.com/sillyhatday/12AU7-Headphone-Amplifier/assets/65309612/ac1c4b83-45c0-4f2f-81c2-c8712ad9e2e9)
+<img width="400" height="410" alt="bravopcb" src="https://github.com/user-attachments/assets/938d127b-7f06-47ff-85ab-860e1134dc6b" />
+<img width="600" height="337" alt="bravoamp1" src="https://github.com/user-attachments/assets/95cabd18-5718-4c8b-8a1c-f8a8cefc1afa" />
 
 ### Cryptoid
 
-![20250711_053313smol](https://github.com/user-attachments/assets/aeb2bd66-a077-45d9-bb98-b86056c0c302)
-![20240820_165001smol](https://github.com/user-attachments/assets/bad99533-41fd-4630-80f1-ab09ea45af66)
+<img width="500" height="666" alt="bravocrypt" src="https://github.com/user-attachments/assets/079acbfe-9893-4eda-9bfa-731c23b936f5" />
+<img width="500" height="666" alt="bravocrypt2" src="https://github.com/user-attachments/assets/67d61f1c-0da4-4876-99f8-4d200223f78c" />
 
 ## General Information on the original amplifier:
 
@@ -41,8 +41,7 @@ The Brimar 12AU7 is where it is at. It looses detail over the other two but does
 
 I hope that anyone who wants to experiment with vacuum tubes can find some enjoyment from this project.
 
-![Bravo-Audio-V2-Class-A-12AU7-Tube-Multi-Hybrid-Headphone-Amplifier-Listen-to-Better-Music-2219735662](https://github.com/sillyhatday/12AU7-Headphone-Amplifier/assets/65309612/a616416b-b9f8-4374-bb6d-3059405e4e6e)
-
+<img width="300" height="300" alt="bravooriginal" src="https://github.com/user-attachments/assets/c1d209f5-68a5-414f-99ce-dcc6da6afa05" />
 
 # Bill of Materials:
 | Part | Quantity |
