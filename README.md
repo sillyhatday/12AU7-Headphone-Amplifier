@@ -20,8 +20,8 @@ I've designed it to use the power supply from my existing unit. The modification
 
 ### Cryptoid
 
-<img width="500" height="666" alt="bravocrypt" src="https://github.com/user-attachments/assets/079acbfe-9893-4eda-9bfa-731c23b936f5" />
-<img width="500" height="666" alt="bravocrypt2" src="https://github.com/user-attachments/assets/67d61f1c-0da4-4876-99f8-4d200223f78c" />
+<img width="400" height="533" alt="bravocrypt" src="https://github.com/user-attachments/assets/079acbfe-9893-4eda-9bfa-731c23b936f5" />
+<img width="400" height="533" alt="bravocrypt2" src="https://github.com/user-attachments/assets/67d61f1c-0da4-4876-99f8-4d200223f78c" />
 
 ## General Information on the original amplifier:
 
