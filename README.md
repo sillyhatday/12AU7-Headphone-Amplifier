@@ -100,7 +100,20 @@ Experiment and find out what sounds best to you.
 The original design once more used less than ideal components. The choice of 1uf was decent enough but caused a bass roll off in the sub bass region and as the higher bass frequencies are in the space where this filtering effect happens, it causes phasing issues with those frequencies. Once more affecting the sound quality. Changing to 2.2uf moves the filter even lower and well out of the way. They are not needed at all if your source connected to the input has no DC bias on it. Any of that will affect the sound quality and/or throw the tube into a run away.
 The other issue is the type of capacitor used. The original used electrolytic type. The problem with this is the input has no DC bias on either side of it. So with AC source input you are running the capacitor into reverse bias. It’s well within the tolerance limits but it still uses the capacitor in a non optimal way. So 2.2uf film capacitors are used instead. The bass should be cleaner and possibly sound better over all using a more suitable capacitor type.
 
+## Status
+
+### Todo:
+- Tidy up readme from endless waffle. Update it for major fix.
+- Implement negative feedback resistor for gain reduction.
+- Fix the bloody pot rotation direction to be standard.
+- RC circuit on current source supply for cleaner supply.
+- Route large ground currents direct to supply capacitor on own traces.
+- Capacitor across LED to shunt noise to ground.
+
 ## Changelog:
+V1.4
+- Fixed major issue with pin out miss match on the LM317 regulator. It was wired backwards and acting as a diode. Plate voltage was tied to heater voltage through an internal diode.
+- Changed bias resistor to bring regulation voltage on heaters down from 7.2v to a rough 6.3v.
 
 V1.2
 - Added valve anode bias adjustment pots with limiting resistor and test points for easier bias setting.
@@ -132,7 +145,7 @@ V1.1
 - Input gain switch. Probably add a selectable resistor to the input volume pot to tame the volume. You barely have to turn this thing 45 degrees from 0 and it blows out your ears.
 - Higher running voltage. This will probably be the hardest to implement. It most probably will not work with this design or require many parallel parts to distribute extra power losses. This will also make the size much much bigger than before. Probably double the voltage to 48v and quadruple the amount of MOSFETS and different current regulation. Might not even sound better.
 - Is it possible to create a true balanced headphone output. It might not even be possible with this design. IDK I'm just a smol boi.
-- Using of different valves from the family like a 12AX7 and 12AT7. Any benifit?
+- Using of different valves from the family like a 12AX7 and 12AT7. Any benefit?
 
 ## License
 
