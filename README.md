@@ -28,7 +28,7 @@ Many of the more invested audio geeks will say it sounds bad. That's unfair. It 
 
 So this project carries on the legacy of an absolute entry-level valve headphone amp. Even with high-quality parts, it doesn't cost much more than the original did.
 
-<img width="300" height="300" alt="Original Bravo Audio V2" src="https://github.com/user-attachments/assets/c1d209f5-68a5-414f-99ce-dcc6da6afa05" />
+<img width="250" height="250" alt="Original Bravo Audio V2" src="https://github.com/user-attachments/assets/c1d209f5-68a5-414f-99ce-dcc6da6afa05" />
 
 ## Improvements over the original
 
@@ -44,6 +44,10 @@ The board is designed to use the power supply from the original unit. The change
 - The awful blue LED removed
 
 ## Build photos
+
+### New prototype
+
+<img width="600" alt="Headphone_Amp_12AU7_Tube2" src="https://github.com/user-attachments/assets/8555529c-3ddb-4ff8-aa05-126a7ec06ce4" />
 
 ### Mine
 
@@ -65,7 +69,7 @@ Valve choice is what this amp is all about, and the differences in sound between
 | **Brimar 12AU7** | Where it's at, and my long-term choice. It's a little less detailed than the other two but not muffled. It smooths the midrange without pushing it back and gives the low end a butter-smooth clarity and a boost over the RCA. The whole sound has a warm tone. It's great with rock and metal: brittle guitars lose their edge and meld into a thick soup without losing the individual details. General good all around for most genres. |
 | **Mullard 12AU7** | This tube works just fine, it does not like the anode voltage being down at 11v. Similar to the Brimar, it's the smoothest here. It's got a nice big bass. General warm character. The highs are tamed and soft. Generally relaxed and pleasing. It's a very coloured sound. I like a little less warmth personally. I'd still rate this 2nd after the Brimar. |
 | **Mazda 12AU7** | Intimate vocals, guitar and snare details pop through the mix, tight detailed bass, crisp highs. Mid bass is muddy. Grunge & post punk sound great here. More ambient music it's missing the wider soundstage and airiness. It has its place, I like it and it's way better than the Philips. |
-| **Mullard 12AT7** | On its way to me |
+| **Mullard 12AT7** | Amazing sound. Pure colour, big, wide and airy. It makes up for it with insane compressed syrup sound, dynamics out the window. Highly recommend to have this, but not as your only tube. It trades fine detail and accuracy for a full, lush, non-fatiguing sound. When pushed, it doesn't hard-clip it gradually thickens up to a gooey soup. Technically awful, off the scale for fun. |
 
 Other types that should work, though I haven't tested them: 6189, 12AX7, 12AT7, 12U7 & 5814.
 
