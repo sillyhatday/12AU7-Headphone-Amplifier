@@ -60,10 +60,12 @@ Valve choice is what this amp is all about, and the differences in sound between
 
 | Valve | Character |
 |---|---|
-| **Philips 5963** | Probably the worst I've heard. It's detailed and clear but has no soundstage. It's so cheap it's still worth getting one to play with. Sounds fun with electronic music. |
+| **Philips 5963** | Probably the worst I've heard. It's detailed and clear but has no soundstage. It's so cheap it's still worth getting one to play with. Sounds fun with electronic music. I need to revisit it with higher plate voltage setting. |
 | **RCA 5963 (grey plate)** | Warmer, with a much more open sound and the magic you want from a tube amp. It has the most airy, open soundstage I've heard from headphones, and new details come through naturally. It loses some low end, so it suits slower, detailed music. I've listened to Ethel Cain on it lately for adding a huge airy sparkle to the guitars and keys. |
-| **Brimar 12AU7** | Where it's at, and my long-term choice. It's a little less detailed than the other two but not muffled. It smooths the midrange without pushing it back and gives the low end a butter-smooth clarity and a boost over the RCA. The whole sound has a warm tone. It's great with rock and metal: brittle guitars lose their edge and meld into a thick soup without losing the individual details. |
-| Mullard 12AU7 | I need to revisit this one with the updated design. It was a poor sound. No bass at all, muffled and just weird. Could be a bad tube, it looks well used |
+| **Brimar 12AU7** | Where it's at, and my long-term choice. It's a little less detailed than the other two but not muffled. It smooths the midrange without pushing it back and gives the low end a butter-smooth clarity and a boost over the RCA. The whole sound has a warm tone. It's great with rock and metal: brittle guitars lose their edge and meld into a thick soup without losing the individual details. General good all around for most genres. |
+| **Mullard 12AU7** | This tube works just fine, it does not like the anode voltage being down at 11v. Similar to the Brimar, it's the smoothest here. It's got a nice big bass. General warm character. The highs are tamed and soft. Generally relaxed and pleasing. It's a very coloured sound. I like a little less warmth personally. I'd still rate this 2nd after the Brimar. |
+| **Mazda 12AU7** | Intimate vocals, guitar and snare details pop through the mix, tight detailed bass, crisp highs. Mid bass is muddy. Grunge & post punk sound great here. More ambient music it's missing the wider soundstage and airiness. It has its place, I like it and it's way better than the Philips. |
+| **Mullard 12AT7** | On its way to me |
 
 Other types that should work, though I haven't tested them: 6189, 12AX7, 12AT7, 12U7 & 5814.
 
