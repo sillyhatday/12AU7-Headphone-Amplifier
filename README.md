@@ -1,16 +1,19 @@
-# 12AU7 Headphone Amplifier
+# Vacuum Tube Headphone Amplifier
 
-A hybrid headphone amplifier: a 12AU7 valve preamp driving a MOSFET output stage. It's based on the Bravo Audio V2 and fixes that design's weak spots.
+A hybrid headphone amplifier with a valve preamp state into a MOSFET output stage.
 
-> [!NOTE]
-> This is probably the cheapest way to get into vacuum tube amplification.
+This was based on the Bravo Audio V2. It has since progressed quite a bit from then in its design, so I consider it to be its own thing going forwards.
+
+The amplifier works with multiple different vacuum tube types. Originally for use with a 12AU7, the amplifier better supports other vacuum tubes now with modifications such as negative feedback.
 
 ## Contents
 
 - [Background](#background)
+- [Power Output](#power-output)
+- [Vacuum Tube Options](#vacuum-tube-options)
 - [Improvements over the original](#improvements-over-the-original)
 - [Build photos](#build-photos)
-- [Valve choice](#valve-choice)
+- [Tube Reviews](#valve-choice)
 - [Bill of materials](#bill-of-materials)
 - [Design breakdown](#design-breakdown)
 - [Status](#status)
@@ -18,17 +21,36 @@ A hybrid headphone amplifier: a 12AU7 valve preamp driving a MOSFET output stage
 - [Future ideas](#future-ideas)
 - [License](#license)
 
-## Background
+## Power Output
 
-I used a Bravo Audio V2 on and off for about ten years. The build quality is bad, and it's a miracle it lasted that long given the repairs, modifications and heavy use. When I went to buy a replacement, they had disappeared from the internet. So I built my own and improved it along the way.
+| Power Output | Headphone Impedance | Notes |
+| ------------------- | ------------------------------- | -------- |
+| 230mW RMS | 20 Ω | Current limited |
+| 250mW RMS | 32 Ω | Maximum output |
+| 100mW RMS | 80 Ω | Sweet spot |
+| 55mW RMS  | 150 Ω | Sweet spot |
+| 27mW RMS  | 300 Ω | Max suggested |
+| 14mW RMS | 600 Ω | Weak |
 
-From around 2013, the Bravo was the cheapest real vacuum tube headphone amp you could buy, at roughly £60. Plenty of the cheap Chinese valve amps from that era were trash, and some didn't even use the valve in the signal path. This one was a curiosity and a gateway to better tube gear, and it earned some genuine praise.
+Max voltage = 2.85VRMS
+Max current = 150mARMS
 
-Many of the more invested audio geeks will say it sounds bad. That's unfair. It sounds good. Better equipment existing doesn't move the threshold of what sounds good; it only moves the threshold people use to justify spending more. With a few small modifications, it could compete with amplifiers four times the price.
+Don't let the low power figures turn you away. An iPod or laptop can only manage a tenth of the power at much lower impedances. You'd be lucky to get 5mW into 300Ω. I use HD600 and it's not short of power to push them.
 
-So this project carries on the legacy of an absolute entry-level valve headphone amp. Even with high-quality parts, it doesn't cost much more than the original did.
+### Vacuum Tube Options
 
-<img width="250" height="250" alt="Original Bravo Audio V2" src="https://github.com/user-attachments/assets/c1d209f5-68a5-414f-99ce-dcc6da6afa05" />
+| Tube | Gain |
+| ---- | ---- |
+| 12U7 | 20 |
+| 12AU7 | 17 |
+| 12AT7 | 60 |
+| 12AX7 | 100 |
+| 5963 | 21 |
+| 5814A | 17 |
+| 6189 | 17 |
+
+> [!NOTE]
+> This is probably the cheapest way to get into vacuum tube amplification.
 
 ## Improvements over the original
 
@@ -49,11 +71,13 @@ The board is designed to use the power supply from the original unit. The change
 
 <img width="600" alt="Headphone_Amp_12AU7_Tube2" src="https://github.com/user-attachments/assets/8555529c-3ddb-4ff8-aa05-126a7ec06ce4" />
 
-### Mine
+### Mine & RainDX V2
 
-<img width="600" height="337" alt="bravoamp1" src="https://github.com/user-attachments/assets/95cabd18-5718-4c8b-8a1c-f8a8cefc1afa" />
+<img width="600" alt="WhatsApp Image 2026-12-22 at 12 50 45 PM" src="https://github.com/user-attachments/assets/e22381a3-1c78-4f50-a1f8-3d198d2ade46" />
+<img width="600" alt="WhatsApp Image 2026-12-22 at 12 50 42 PM" src="https://github.com/user-attachments/assets/83f8a531-d042-4587-a399-bec02ccf9708" />
+<img width="600" alt="WhatsApp Image 2026-12-22 at 12 50 45 PM (1)" src="https://github.com/user-attachments/assets/2daf2db7-9cdc-4582-a80b-bfae567a6e3d" />
 
-### Cryptoid's
+### Cryptoid's V1
 
 <img width="400" height="533" alt="bravocrypt" src="https://github.com/user-attachments/assets/079acbfe-9893-4eda-9bfa-731c23b936f5" />
 <img width="400" height="533" alt="bravocrypt2" src="https://github.com/user-attachments/assets/67d61f1c-0da4-4876-99f8-4d200223f78c" />
@@ -130,13 +154,6 @@ The input signal on the grid tries to change the current through the valve. The 
 
 **Setting it:** The aim is for 17.5-18v. This is a loose suggestion as higher or lower voltages change the sound, it forces the tube to behave differently on these low voltages. On all amps it is not a value to be moved, but here it doesn't damage anything. Higher voltages moves heat losses onto the regulators and removes some from the MOSFETs.
 
-Measuring current directly is awkward, so measure voltage instead. With the amp idling, measure across:
-
-- **TP1 to TP3** (one channel)
-- **TP2 to TP3** (the other channel)
-
-The reading varies with the valve, but most are similar.
-
 > [!WARNING]
 > The adjustment range is larger than needed. Short periods at the extremes won't cause damage, but I can't guarantee you won't boil your 12AU7 and output MOSFETs.
 
@@ -156,16 +173,25 @@ The original used a 47R output resistor, which makes zero sense. Any 32Ω headph
 
 ## Status
 
-### To do
+### Done
 
-- [ ] Add a negative feedback resistor to reduce gain
-- [ ] Add select-able gain switch for tube swapping or different audio sources
-- [ ] Fix the bloody pot rotation direction to be standard
-- [ ] Add an RC filter on the current source supply for a cleaner supply
-- [ ] Route large ground currents directly to the supply capacitor on their own traces
-- [ ] Add a capacitor across the LED to shunt noise to ground
+- [x] Add a negative feedback resistor to reduce gain
+- [x] Add select-able gain switch for tube swapping or different audio sources
+- [x] Fix the bloody pot rotation direction to be standard
+- [x] Add an RC filter on the current source supply for a cleaner supply
+- [x] Add a capacitor across the LED to shunt noise to ground
 
 ## Changelog
+
+### V2.0
+
+- Negative feedback circuit added for stability and gain reduction.
+- Gain switch.
+- Volume pot rotation standardised finally.
+- RC filter added to current source supply for stability and noise.
+- Capacitor added across current source LED for noise reduction.
+- Grid leak resistor value changed.
+- Grid input resistor added.
 
 ### V1.4
 
